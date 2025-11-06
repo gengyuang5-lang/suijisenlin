@@ -1,0 +1,17 @@
+﻿ID,Home Owner,Marital Status,Annual Income,,Defaulted,prediction
+1,Yes,Divorced,High,,Yes,Yes
+2,No,Married,Medium,,No,No
+3,No,Single,Low,,No,No
+4,Yes,Married,Hign,,No,No
+5,No,Single,Medium,,Yes,No
+6,No,Single,Low,,Dubious,No
+7,Yes,Married,Low,,No,Yes
+8,No,Married,Low,,Yes,Yes
+9,Yes,Divorced,High,,Yes,Yes
+10,No,Married,Medium,,No,No
+11,No,Single,Low,,No,No
+13,Yes,Married,Hign,,No,No
+14,No,Single,Medium,,Yes,No
+15,No,Single,Low,,Dubious,No
+16,Yes,Married,Low,,No,Yes
+17,No,Married,Low,,Yes,Yes

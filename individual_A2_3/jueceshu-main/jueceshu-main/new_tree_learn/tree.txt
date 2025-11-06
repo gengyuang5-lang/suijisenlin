@@ -1,0 +1,7 @@
+if Annual Income <= 1.5:
+  if Marital Status <= 1.5:
+    Leaf -> predict Yes
+  else:
+    Leaf -> predict No
+else:
+  Leaf -> predict No
